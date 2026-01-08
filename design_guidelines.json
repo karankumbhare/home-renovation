@@ -1,0 +1,190 @@
+{
+  "design_system": {
+    "typography": {
+      "font_family": {
+        "heading": "Space Grotesk, sans-serif",
+        "body": "Manrope, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-[0.9]",
+        "h2": "text-4xl md:text-5xl font-bold tracking-tight",
+        "h3": "text-2xl md:text-3xl font-semibold tracking-tight",
+        "body_lg": "text-lg md:text-xl leading-relaxed text-muted-foreground",
+        "body_base": "text-base leading-relaxed text-muted-foreground",
+        "caption": "text-sm font-medium uppercase tracking-widest text-muted-foreground"
+      }
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "name": "Blueprint Navy",
+          "hex": "#0F172A",
+          "tailwind": "bg-slate-900 text-white"
+        },
+        "secondary": {
+          "name": "Safety Orange",
+          "hex": "#F97316",
+          "tailwind": "bg-orange-500 text-white"
+        },
+        "background": {
+          "name": "Paper White",
+          "hex": "#FAFAF9",
+          "tailwind": "bg-stone-50"
+        },
+        "surface": {
+          "name": "Concrete",
+          "hex": "#FFFFFF",
+          "tailwind": "bg-white border-stone-200"
+        }
+      },
+      "usage": {
+        "public_site": "Light mode default. High contrast navy text on stone backgrounds. Orange accents for CTAs only.",
+        "admin_panel": "Dark sidebar (Slate-900). Light content area (Slate-50). White cards for data."
+      }
+    },
+    "spacing": {
+      "container": "max-w-7xl mx-auto px-6 md:px-12",
+      "section_padding": "py-20 md:py-32",
+      "element_gap": "gap-8 md:gap-12"
+    },
+    "visual_enhancers": {
+      "radius": "rounded-none md:rounded-sm",
+      "shadows": "shadow-[4px_4px_0px_0px_rgba(15,23,42,1)]",
+      "borders": "border border-stone-200",
+      "textures": "bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"
+    }
+  },
+  "components": {
+    "public": {
+      "HeroSection": {
+        "description": "Split layout. Left: Massive typography 'RENOVATE / ELEVATE'. Right: Hero image with a floating 'Before' card.",
+        "specs": "h-screen min-h-[600px] flex items-center relative overflow-hidden"
+      },
+      "ServicePod": {
+        "description": "Bento-grid style. Not just icons. Use large numbers (01, 02) and hover reveal effects.",
+        "specs": "p-8 border border-stone-200 hover:border-orange-500 transition-colors duration-300 group"
+      },
+      "ProjectGallery": {
+        "description": "Masonry layout (Tetris Grid). Mix of tall and wide images.",
+        "specs": "grid grid-cols-1 md:grid-cols-12 gap-4"
+      },
+      "TestimonialCard": {
+        "description": "Minimalist. Large quote mark. User image on bottom left.",
+        "specs": "bg-white p-8 shadow-sm border-l-4 border-orange-500"
+      }
+    },
+    "admin": {
+      "Sidebar": {
+        "description": "Fixed left. Dark Slate-900. White text. Active state: Orange-500 text + bg-white/5.",
+        "specs": "w-64 h-screen fixed left-0 top-0 bg-slate-900 text-slate-300"
+      },
+      "DashboardCard": {
+        "description": "Clean white card with value and trend indicator.",
+        "specs": "bg-white p-6 rounded-lg border border-slate-200 shadow-sm"
+      },
+      "DataTable": {
+        "description": "Shadcn Table. Dense. Row actions on right.",
+        "specs": "w-full text-sm text-left"
+      }
+    }
+  },
+  "assets": {
+    "images": {
+      "hero": {
+        "url": "https://images.unsplash.com/photo-1758548157747-285c7012db5b?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Modern bright living room renovation",
+        "position": "Home Page Hero"
+      },
+      "services": {
+        "planning": {
+          "url": "https://images.unsplash.com/photo-1577561776790-1a20c419b1a2?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Architect sketching plans",
+          "position": "Services - Planning"
+        },
+        "kitchen": {
+          "url": "https://images.unsplash.com/photo-1764526612515-6b4ab2868a6e?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Modern kitchen renovation",
+          "position": "Services - Kitchens"
+        },
+        "painting": {
+          "url": "https://images.unsplash.com/photo-1731044492717-aefeb9150af6?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Professional painter",
+          "position": "Services - Painting"
+        }
+      },
+      "about": {
+        "team": {
+          "url": "https://images.pexels.com/photos/7937659/pexels-photo-7937659.jpeg",
+          "alt": "Construction team meeting",
+          "position": "About Us - Team"
+        },
+        "craftsmanship": {
+          "url": "https://images.unsplash.com/photo-1758548157499-c61b0730dc42?crop=entropy&cs=srgb&fm=jpg&q=85",
+          "alt": "Detail of staircase",
+          "position": "About Us - Details"
+        }
+      },
+      "testimonials": {
+        "client1": {
+          "url": "https://images.pexels.com/photos/7415122/pexels-photo-7415122.jpeg",
+          "alt": "Happy couple with keys",
+          "position": "Testimonials"
+        },
+        "client2": {
+          "url": "https://images.pexels.com/photos/7464464/pexels-photo-7464464.jpeg",
+          "alt": "Satisfied homeowner",
+          "position": "Testimonials"
+        }
+      }
+    },
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 1.5px. Size 24px for UI, 48px for Features."
+    }
+  },
+  "layout_strategies": {
+    "public": {
+      "grid": "grid-cols-1 md:grid-cols-12 gap-6",
+      "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"
+    },
+    "admin": {
+      "layout": "flex h-screen bg-slate-100",
+      "main": "flex-1 overflow-y-auto p-8 ml-64"
+    }
+  },
+  "instructions_to_main_agent": {
+    "general": [
+      "Use 'Space Grotesk' for all headings. Import from Google Fonts.",
+      "Use 'Manrope' for all body text. Import from Google Fonts.",
+      "Do not use standard Bootstrap-style columns. Use the 'Tetris Grid' for galleries.",
+      "Ensure all interactive elements have hover states (text color change, border color change, or slight lift).",
+      "For the Admin Panel, prioritize density and clarity over artistic whitespace."
+    ],
+    "specific_files": {
+      "App.js": "Setup React Router with layouts for Public (Header/Footer) and Admin (Sidebar).",
+      "tailwind.config.js": "Extend theme with 'blueprint-navy' (#0F172A) and 'safety-orange' (#F97316).",
+      "index.css": "Add @import for fonts. Add global styles for smooth scrolling."
+    }
+  },
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
